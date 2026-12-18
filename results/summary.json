@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-18",
+  "module": "example.com/pz15-tests",
+  "testify_version": "v1.12.1",
+  "platform": "windows/amd64",
+  "cpu": "Intel Core i7-10750H @ 2.60GHz",
+  "top_level_tests": [
+    "TestSum_Table",
+    "TestDivide_OkAndError",
+    "TestMustDivide",
+    "TestService_FindIDByEmail",
+    "TestService_RepositoryError",
+    "TestClip"
+  ],
+  "subtest_count": 34,
+  "coverage_percent": {
+    "mathx": 100.0,
+    "service": 100.0,
+    "stringsx": 100.0
+  },
+  "benchmarks": [
+    {
+      "iterations": 449370375,
+      "ns_per_op": 2.646,
+      "bytes_per_op": 0,
+      "allocs_per_op": 0
+    },
+    {
+      "iterations": 440065951,
+      "ns_per_op": 2.684,
+      "bytes_per_op": 0,
+      "allocs_per_op": 0
+    },
+    {
+      "iterations": 446042929,
+      "ns_per_op": 2.695,
+      "bytes_per_op": 0,
+      "allocs_per_op": 0
+    }
+  ],
+  "benchmark_median_ns_per_op": 2.684,
+  "benchmark_note": "Sum call plus benchmark loop/input update; not isolated machine addition latency"
+}
